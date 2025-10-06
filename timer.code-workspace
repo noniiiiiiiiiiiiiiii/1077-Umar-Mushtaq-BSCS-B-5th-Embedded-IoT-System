@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "timer",
+			"path": "../timer"
+		},
+		{
+			"name": "display_oled",
+			"path": "../display_oled"
+		}
+	],
+	"settings": {}
+}
